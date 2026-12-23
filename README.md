@@ -9,10 +9,10 @@ Software Engineer and system architect from Pakistan with 6+ years of designing 
 
 ## Tech I use
 
-**Backend:** PHP 8, Laravel, Livewire, Inertia.js, Node.js, NestJS, Express, GraphQL, REST
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Native (Expo)
-**Data:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, Eloquent, RabbitMQ, Kafka, Elasticsearch
-**DevOps:** Docker, GitHub Actions, Nginx, Cloudflare, Hetzner, AWS (EC2, S3), Vercel
+- **Backend:** PHP 8, Laravel, Livewire, Inertia.js, Node.js, NestJS, Express, GraphQL, REST
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Native (Expo)
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, Eloquent, RabbitMQ, Kafka, Elasticsearch
+- **DevOps:** Docker, GitHub Actions, Nginx, Cloudflare, Hetzner, AWS (EC2, S3), Vercel
 
 ## Learning projects
 
